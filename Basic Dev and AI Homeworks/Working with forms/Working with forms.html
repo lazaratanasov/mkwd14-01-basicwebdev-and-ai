@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dado Tea Lunch Special</title>
+</head>
+
+<body>
+    <h1>Dado Tea Lunch Special</h1>
+    <p>
+        Monday through Friday<br>
+        11am &mdash; 3pm<br>
+        $9.95 plus tax<br><br>
+        Includes a sandwich, snack, and a drink.
+    </p>
+
+    <form action="Thankyouforordering.html" method="post">
+
+        <fieldset>
+            <legend><b>Order Information</b></legend>
+            <br>
+
+            <label for="customer-name">Name</label><br>
+            <input type="text" id="customer-name" name="customerName" required>
+
+            <br><br>
+
+            <input type="radio" id="where-here" name="where" value="here" required>
+            <label for="where-here">Here</label><br>
+
+            <input type="radio" id="where-togo" name="where" value="togo">
+            <label for="where-togo">To Go</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Sandwiches -->
+        <fieldset>
+            <legend><b>Sandwiches</b></legend>
+
+            <h3>Monday</h3>
+            <input type="radio" id="sandwich-tomato-mozzarella" name="sandwich" value="tomato-mozzarella" required>
+            <label for="sandwich-tomato-mozzarella">Tomato Mozzarella</label><br>
+
+            <input type="radio" id="sandwich-chicken-salad" name="sandwich" value="chicken-salad">
+            <label for="sandwich-chicken-salad">Chicken Salad</label>
+
+            <h3>Tuesday</h3>
+            <input type="radio" id="sandwich-greek-salad-wrap" name="sandwich" value="greek-salad-wrap">
+            <label for="sandwich-greek-salad-wrap">Greek Salad Wrap</label><br>
+
+            <input type="radio" id="sandwich-toto-wrap" name="sandwich" value="toto-wrap">
+            <label for="sandwich-toto-wrap">Toto Wrap</label>
+
+            <h3>Wednesday</h3>
+            <input type="radio" id="sandwich-red-pepper-hummus" name="sandwich" value="red-pepper-hummus">
+            <label for="sandwich-red-pepper-hummus">Red Pepper Hummus</label><br>
+
+            <input type="radio" id="sandwich-roasted-turkey" name="sandwich" value="roasted-turkey">
+            <label for="sandwich-roasted-turkey">Roasted Turkey</label>
+
+            <h3>Thursday</h3>
+            <input type="radio" id="sandwich-carrot-ginger-hummus" name="sandwich" value="carrot-ginger-hummus">
+            <label for="sandwich-carrot-ginger-hummus">Carrot-Ginger Hummus Wrap</label><br>
+
+            <input type="radio" id="sandwich-egg-salad" name="sandwich" value="egg-salad">
+            <label for="sandwich-egg-salad">Egg Salad</label>
+
+            <h3>Friday</h3>
+            <input type="radio" id="sandwich-dado-wrap" name="sandwich" value="dado-wrap">
+            <label for="sandwich-dado-wrap">Dado Wrap</label><br>
+
+            <input type="radio" id="sandwich-tuna-salad" name="sandwich" value="tuna-salad">
+            <label for="sandwich-tuna-salad">Tuna Salad</label>
+
+            <br><br>
+            <hr>
+            <!-- Extra option -->
+            <input type="checkbox" id="gluten-free-bread" name="glutenFreeBread" value="yes">
+            <label for="gluten-free-bread">Gluten Free Bread (75¢ extra)</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Snacks-->
+        <fieldset>
+            <legend><b>Snacks</b></legend>
+            <br>
+
+            <input type="radio" id="snack-apple" name="snack" value="apple" required>
+            <label for="snack-apple">Apple</label><br>
+
+            <input type="radio" id="snack-banana" name="snack" value="banana">
+            <label for="snack-banana">Banana</label><br>
+
+            <input type="radio" id="snack-chips" name="snack" value="chips">
+            <label for="snack-chips">Potato Chips</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Drinks-->
+        <fieldset>
+            <legend><b>Drinks</b></legend>
+            <br>
+
+            <label for="drink">Drink</label><br>
+            <select id="drink" name="drink" required>
+                <option value="" disabled selected>Please select your choice</option>
+                <option value="coffee">Coffee</option>
+                <option value="iced-coffee">Iced Coffee</option>
+                <option value="peppermint">Organic Peppermint</option>
+                <option value="sencha-hot">Hot Sencha Green Tea</option>
+                <option value="sencha-iced">Iced Sencha Green Tea</option>
+                <option value="keemun-hot">Hot Keemun Black Tea</option>
+                <option value="keemun-iced">Iced Keemun Black Tea</option>
+            </select>
+
+            <br><br>
+            <hr>
+            <input type="checkbox" id="bubble-tea-upgrade" name="bubbleTeaUpgrade" value="yes">
+            <label for="bubble-tea-upgrade">Regular size Bubble Tea (+$1.50 extra)</label><br>
+            <input type="checkbox" id="large-drink" name="largeDrink" value="yes">
+            <label for="large-drink">Large drink (+75¢ extra)</label>
+        </fieldset>
+
+        <br>
+
+        <p>
+            <button type="submit">Place Order</button>
+        </p>
+
+    </form>
+</body>
+
+</html>
